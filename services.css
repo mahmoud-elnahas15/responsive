@@ -1,0 +1,13 @@
+/* =====servicers page dsign */
+/* start header */
+
+.header{
+    background-color: #eae7e7a2;
+    padding:30px 200px ;
+}
+.services , .contact{
+    height: 100vh;
+}
+ .section2{
+    margin-bottom: 100px;
+}

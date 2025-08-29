@@ -1,0 +1,363 @@
+*{
+margin: 0;
+border: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    
+  
+    font-family: Arial, sans-serif;
+   
+
+    
+}
+body .background-page1{
+    margin-top: 0;
+     background-color: #eae7e7a2;
+     height: 100vh;
+}
+body .width-page{
+      
+  
+   margin:0 15% 0 15%;
+ width: 70%;
+}
+.section1 {
+
+height: 100vh;
+
+}
+.header{
+    
+    width: 100%;
+    margin-bottom: 50px;
+    padding-top: 40px;
+}
+.logo{
+    float: left;
+
+}
+.logo img ,.logo p{
+    float: left;
+    padding: 4px;
+    font-weight: bold;
+}
+
+.nav{
+    float: right;
+    
+   
+}
+.nav a, .nav img{
+    text-decoration: none;
+    /* padding-left: 50px; */
+    margin-left: 60px;
+    font-weight: 500;
+    color: black;
+}
+
+.clear{
+    clear: both;
+}
+/* start welectom design */
+.welcome-page{
+    width: 100%;
+    margin-top: 200px;
+}
+.continar-welcome-text{
+    float: left;
+    margin-bottom: 30px;
+
+}
+.img-dish{
+    float: right;
+
+ margin-left: 20px;
+     margin-bottom: 30px;
+     width: 40%;
+
+}
+.img-dish img{
+     width: 80%;
+}
+.continar-welcome-text h1{
+  padding-bottom: 20px;
+  font-size: 48px;
+  font-weight: bold;
+}
+ .btn-shop-now{
+    background-color: #ff6600;
+    color: #fefefe;
+    margin-top: 30px;
+    margin-right: 5px;
+ }
+ .btn-contact{
+        margin-top: 30px;
+        margin-left: 5px;
+        background-color: black;
+        color: #fefefe;
+ }
+
+/* ========================End section 1====================== */
+
+/* ========================Start section 2====================== */
+.section2{
+  
+    width: 100%;
+    margin-bottom: 50px;
+  margin: 50px 10% 0 10%;
+}
+.section2 .head-text{
+    text-align: center;
+    margin-top: 20px;
+}
+.section2 .head-text h2{
+    font-weight: bold;
+   
+    margin-bottom: 5px;
+    padding-top: 50px;
+}
+.section2 .head-text p{
+    font-size: 14px;
+    font-weight: 300;
+}
+.card-continar{
+ width: 100%;
+}
+.card-continar div{
+    float: left;
+    width: 31.5%;
+    border: 0.5px solid rgba(0, 0, 0, 0.062);
+    padding: 10px;
+    margin-left: 10px;
+ /* box-shadow: 4px 4px 10px gray; */
+
+   
+}
+.card-continar div:hover{
+border-top: 5px solid #ff6600;
+
+}
+.card-continar .card1{
+    margin:0;
+}
+.head-text{
+   
+    margin-bottom: 50px;
+}
+
+.card-continar div  {
+
+   text-align: center;
+   
+   padding: 30px;
+
+}
+.card-continar div img{
+    margin-top: 10px;
+    width: 80px;
+    height: 76px;
+}
+.card-continar div h4{
+    color:#ff6600 ;
+    padding: 10px;
+    margin:10px 0;
+}
+.section2 .btn-read-more{
+ text-align: center;
+ /* width: 100%; */
+ 
+}
+ 
+
+
+
+
+/* ========================End section 2====================== */
+/* ========================Start section 3====================== */
+.section3{
+      width: 80%;
+    background-color: white;
+    margin: 0 10% 0 10%;
+  
+}
+.section3 .text-head {
+    text-align: center;
+    margin: 50px 0;
+}
+.section3 .text-head h3{
+    font-weight: 900;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+
+}
+.fruits-type-info{
+    margin-top: 70px;
+    /* margin-left: 100px; */
+    margin-bottom: 100px;
+    padding-bottom: 100px;
+
+}
+.fruits-type-info .info{
+    float: left;
+    width: 50%;
+ 
+}
+.fruits-type-info .info h4{
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+
+.fruits-type-info .img{
+    float:right;
+    width: 50%;
+    height: 10%;
+    padding-left: 200px;
+}
+.fruits-type-info img{
+    width: 40%; 
+}
+.fruits-type-info .grapes{
+    height: 150px;
+}
+
+/* ========================End section 3====================== */
+
+/* ========================start section 4====================== */
+.section4{
+    background-image: url(./images/tasty.png);
+    height: 50vh;
+    background-size:contain;
+}
+.section4 h4{
+    text-align: center;
+    font-size: 100px;
+    color: #fefefe;
+    font-weight: bold;
+  
+    line-height:  50vh; ;
+    margin: auto 0;
+
+}
+/* ========================End section 4====================== */
+/* ========================start section 5====================== */
+.section5{
+    margin-top: 50px;
+    text-align: center;
+}
+.section5 p{
+    margin: 10px;
+}
+.section5 img{
+    margin: 10px;
+}
+/* ========================End section 5====================== */
+/* ========================start section 6====================== */
+.section6{
+    margin-top: 200px;
+    margin-left:10% ;
+}
+.contact-conatinar .contact-label-info{
+    
+    float: left;
+      padding: 10% 0;
+
+}
+.contact-conatinar .contact-label-info input{
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.219) ;
+    padding:3px;
+    margin-bottom: 10px;
+}
+.contact-conatinar .contact-label-info [placeholder="Massage"]{
+    margin-top:20px;
+}
+.contact-conatinar .contact-label-info input:focus{
+ outline: none;
+}
+
+.section6 .contact-conatinar .image{
+    float: right;
+    padding: 5% 0;
+
+
+}
+.section6 .contact-conatinar .image img{
+    height: 400px;
+    width: 180px;
+}
+
+
+/* ========================End section 6====================== */
+/* ========================start section 7====================== */
+.section7{
+       width: 80%;
+    background-color: white;
+    margin: 50px 10% 0 10%;
+}
+.section7 div{
+    float: left;
+    width: 20%;
+    padding-right:2%;
+    margin-right: 60px;
+}
+.section7 div h3{
+    margin-bottom: 20px;
+}
+.section7 .fruits ,.section7 .Services, .section7 .List {
+   padding-right: 150px;
+    
+}
+
+.section7 .social h3{
+    margin-bottom: 20px;
+}
+.section7 .social{
+    width: 400spx; 
+}
+.section7 .social .continar-social-meadia-icon{
+    margin: 0;
+    width: 100%;
+}
+.section7 .social .continar-social-meadia-icon img{
+    float: left;
+       padding-right:0;
+    margin-right: 10px;
+    width: 30px;;
+}
+.section7 .sub{
+    margin:20px 0;
+
+
+}
+.section7 input{
+    border: 1px solid rgba(0, 0, 0, 0.612);
+    height: 25px;
+}
+.section7 .social .btn{
+    margin-top: 20px;
+}
+/* ========================End section 7====================== */
+
+   /*===start footer ======  */
+   .footer{
+    margin-top: 100px;
+     background-color: #eae7e7a2;
+   }
+   .footer p{
+    text-align: center;
+    padding: 20px 50px;
+   }
+
+/* design main button */
+.btn{
+    padding: 10px 30px ;
+    
+}
+.btn:hover{
+    background-color: transparent;
+    border: 3px solid black;
+    color: black;
+}
